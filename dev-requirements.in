@@ -1,0 +1,8 @@
+# Run pip-compile dev-requirements.in to produce corresponding
+# requirements.txt file.
+
+# Include dependencies from requirements.in file.
+-r requirements.in
+
+# DEV DEPENDENCIES
+pytest==9.0.2

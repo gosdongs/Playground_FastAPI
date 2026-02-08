@@ -1,0 +1,5 @@
+# Run pip-compile requirements.in to produce corresponding
+# requirements.txt file.
+
+# CORE DEPENDENCIES
+fastapi==0.128.5
